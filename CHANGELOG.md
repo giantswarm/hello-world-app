@@ -7,6 +7,10 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ## [Unreleased]
 
+### Added
+
+- E2E test suites (`basic` and `upgrade`) running on vcluster in HelmRelease mode.
+
 ## [3.2.3] - 2026-09-29
 
 ### Fixed
