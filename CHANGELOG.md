@@ -7,6 +7,10 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ## [Unreleased]
 
+### Changed
+
+- Update architect to v10.21.0 and move the ATS tests from `pipenv` to `uv` (`tests/ats/pyproject.toml` and `uv.lock`), as app-test-suite 1.x needs them.
+
 ## [3.2.4] - 2026-10-20
 
 ### Changed
